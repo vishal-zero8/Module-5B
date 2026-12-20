@@ -54,4 +54,4 @@ Column-wise Sorted Array:
 ~~~
 
 ## Result
-np.sort() function-la axis=0 use panni, kudutha 2D NumPy array-oda ovvoru column-aiyum ascending order-la sort panni original array matrum sorted array rendaiyum success-ah print pannirukkom.   
+NumPy Column-wise Sorting: Thus, the NumPy program to sort each column of a given 2D array in ascending order using np.sort(..., axis=0) and display both the original and sorted arrays has been executed successfully.
