@@ -73,4 +73,4 @@ Combined DataFrame (Row-wise):
 ~~~
 
 ## Result
-pd.concat() function-la axis=0 use panni student_data1 matrum student_data2 DataFrames-ah row-wise join panni pudhu DataFrame-la success-ah assign pannittu display pannirukkom.
+Pandas Concatenate DataFrames Row-wise: Thus, the Pandas program to join two DataFrames along rows using pd.concat(..., axis=0) and display the combined DataFrame has been executed successfully.
