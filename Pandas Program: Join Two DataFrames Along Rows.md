@@ -17,9 +17,60 @@ To write a Python program using Pandas to **join two DataFrames along rows** (ro
 ---
 
 ## 💻 Program
+~~~ Python
+import pandas as pd
 
-Add code here
+student_data1 = {
+    "student_id": ["S1", "S2", "S3", "S4"],
+    "name": ["Ananya", "Karthik", "Divya", "Rohan"],
+    "marks": [88, 92, 79, 85],
+}
 
+student_data2 = {
+    "student_id": ["S5", "S6", "S7"],
+    "name": ["Meera", "Siddharth", "Pooja"],
+    "marks": [91, 76, 94],
+}
+
+df1 = pd.DataFrame(student_data1)
+df2 = pd.DataFrame(student_data2)
+
+combined_df = pd.concat([df1, df2], axis=0, ignore_index=True)
+
+print("First DataFrame:")
+print(df1)
+
+print("\nSecond DataFrame:")
+print(df2)
+
+print("\nCombined DataFrame (Row-wise):")
+print(combined_df)
+~~~
 ## Output
+~~~ Test
+First DataFrame:
+  student_id     name  marks
+0         S1   Ananya     88
+1         S2  Karthik     92
+2         S3    Divya     79
+3         S4    Rohan     85
+
+Second DataFrame:
+  student_id       name  marks
+0         S5      Meera     91
+1         S6  Siddharth     76
+2         S7      Pooja     94
+
+Combined DataFrame (Row-wise):
+  student_id       name  marks
+0         S1     Ananya     88
+1         S2    Karthik     92
+2         S3      Divya     79
+3         S4      Rohan     85
+4         S5      Meera     91
+5         S6  Siddharth     76
+6         S7      Pooja     94
+~~~
 
 ## Result
+pd.concat() function-la axis=0 use panni student_data1 matrum student_data2 DataFrames-ah row-wise join panni pudhu DataFrame-la success-ah assign pannittu display pannirukkom.
