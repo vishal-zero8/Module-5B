@@ -61,4 +61,4 @@ Updated Array (Second Column Replaced):
 ~~~
 
 ## Result
-np.delete() use panni 2D NumPy array-oda second column (index 1)-ah remove pannittu, np.insert() moolama pudhu column-ah adhe idathula success-ah insert panni updated array-ah print pannirukkom.   
+NumPy Replace Second Column: Thus, the NumPy program to delete the second column of a 2D array using np.delete() and insert a new column at index 1 using np.insert() has been executed successfully.  
