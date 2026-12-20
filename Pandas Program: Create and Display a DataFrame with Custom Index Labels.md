@@ -46,4 +46,4 @@ f  Siddharth   20.0         3     yes
 ~~~
 
 ## Result
-exam_data dictionary matrum labels list use panni pd.DataFrame() moolama custom index labels-oda DataFrame-ah success-ah create panni display pannirukkom.
+Pandas DataFrame with Custom Index Labels: Thus, the Pandas program to create and display a DataFrame from a dictionary with custom index labels has been executed successfully.
