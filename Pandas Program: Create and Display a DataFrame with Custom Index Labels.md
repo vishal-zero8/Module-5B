@@ -17,8 +17,33 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
+~~~ Python
+import numpy as np
+import pandas as pd
+
+exam_data = {
+    "name": ["Ananya", "Karthik", "Divya", "Rohan", "Meera", "Siddharth"],
+    "score": [12.5, 9.0, 16.5, np.nan, 9.0, 20.0],
+    "attempts": [1, 3, 2, 3, 2, 3],
+    "qualify": ["yes", "no", "yes", "no", "no", "yes"],
+}
+
+labels = ["a", "b", "c", "d", "e", "f"]
+
+df = pd.DataFrame(exam_data, index=labels)
+print(df)
+~~~
 
 ## Output
+~~~ Test
+name  score  attempts qualify
+a     Ananya   12.5         1     yes
+b    Karthik    9.0         3      no
+c      Divya   16.5         2     yes
+d      Rohan    NaN         3      no
+e      Meera    9.0         2      no
+f  Siddharth   20.0         3     yes
+~~~
 
 ## Result
+exam_data dictionary matrum labels list use panni pd.DataFrame() moolama custom index labels-oda DataFrame-ah success-ah create panni display pannirukkom.
