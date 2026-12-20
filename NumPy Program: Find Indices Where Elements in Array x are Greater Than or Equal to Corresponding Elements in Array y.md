@@ -34,4 +34,4 @@ Indices where x >= y: [0 1 3]
 ~~~
 
 ## Result
-np.where(x >= y) use panni, x array-oda elements y array-oda corresponding elements-ah vida greater than or equal-ah irukkura indices-ah success-ah kandupidichu print pannirukkom.
+NumPy Array Comparison (x >= y): Thus, the NumPy program to find the indices where elements of array x are greater than or equal to the corresponding elements of array y using np.where() has been executed successfully.
